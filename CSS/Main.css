@@ -5,6 +5,7 @@
 #trailerpark{
     pointer-events: none;
     position: relative;
+    display: none;
 }
  #whiten{
 color: white !important;

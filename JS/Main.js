@@ -152,11 +152,17 @@ document.addEventListener("DOMContentLoaded", function namedfunq() {
                 }
             }
             getvidtrailers();
-
+            function displayit() {
+                setTimeout(() => {
+                  console.log("Delayed for 1 second.");
+                  document.getElementById("trailerpark").style.display = "block"
+                    }, "5000");
+            }
+            displayit()
             popup.innerHTML = `
         <div class="thecontent" tabindex="0">
-        <div class= "containpost">
-        <iframe class="trailervidi" id = "trailerpark"   controls=0" src="" allowfullscreen ></iframe>
+        <div id = "postedon" class= "containpost">
+            <iframe class="trailervidi" id = "trailerpark"   controls=0" src="" allowfullscreen ></iframe>
           </div>
           <div class="contentdetails">
             <div class="moviebuttons">
