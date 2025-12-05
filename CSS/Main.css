@@ -2,11 +2,19 @@
     height: 100%;
     /* overflow-y: auto; */
 } 
-#trailerpark{
+.trailervidi{
     pointer-events: none;
     position: relative;
-      opacity: 0;
+    /* background-color: red; */
+    position: relative;
+    z-index: 10;
+    /* height: 10000px; */
+      /* opacity: 1; */
   /* transition: opacity 5s ease-in-out; */
+    animation-delay: 0.5s;
+    animation-name: show;
+    animation-duration: 1s;
+    animation-fill-mode:forwards;
 }
  #whiten{
 color: white !important;
@@ -44,8 +52,12 @@ color: white !important;
     /* top: 100; */
 }
 #tryme {
-  opacity: 1;
-  transition: opacity 0.8s ease-in-out;
+    animation-delay: 3s;
+    animation-name: fade;
+    animation-duration: 1s;
+    animation-fill-mode:forwards;
+    position: relative;
+    z-index: 5;
 }
 body{
     overflow-x: hidden;
@@ -810,5 +822,21 @@ margin-right: -2.5rem;
     to {
         left: 40%;
         top: 40%;
+    }
+}
+@keyframes fade {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+@keyframes show {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
     }
 }

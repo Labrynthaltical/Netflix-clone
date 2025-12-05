@@ -152,24 +152,6 @@ document.addEventListener("DOMContentLoaded", function namedfunq() {
                 }
             }
             getvidtrailers();
-            function displayit() {
-            setTimeout(() => {
-                const iframe = document.getElementById("trailerpark");
-                const img = document.getElementById("tryme");
-                if(iframe){
-                iframe.style.opacity = "1"; // fade iframe in
-                img.style.opacity = "0";    // fade image out
-
-                // remove the image after fade completes
-                
-                // img.remove();
-                }
-                else{
-
-                }
-            }, 3000); // wait before swapping
-            }
-            displayit()
             popup.innerHTML = `
         <div class="thecontent" tabindex="0">
         <div id = "postedon" class= "containpost">
