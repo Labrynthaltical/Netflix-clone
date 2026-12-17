@@ -498,8 +498,8 @@ async function getContentLogo() {
     const logo = data.logos?.[0];
     console.log(logo)
     console.log("HIIIIIIIIIIIIi")
-    let testedimage = document.getElementById("trythisimage")
-    testedimage.src =logo.file_path
+    let testedimage = document.querySelector("#trythisimage")
+    testedimage.src =(`https://image.tmdb.org/t/p/w200${logo.file_path}`)
     if (!logo) return null;
 }
 
